@@ -1,0 +1,13 @@
+<html>
+<body onload="document.forms[0].submit();">
+
+<form action="https://shelly-114-eu.shelly.cloud/device/relay/control?auth_key=MjYyNDk3dWlk9EFBBC26BD1F817A96D51581F7DB32B7281BBAD929EE1D69EC39112CCF0E0A72C9633664B69CFDF0&id=fcb46728c3fc"
+      method="POST">
+  <input type="hidden" name="channel" value="0">
+  <input type="hidden" name="turn" value="on">
+</form>v
+
+<p>Schalte Shelly…</p>
+
+</body>
+</html>
